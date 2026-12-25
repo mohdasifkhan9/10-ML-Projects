@@ -1,0 +1,5 @@
+# Keep PDF guide local only (not pushed to GitHub)
+10-ML-Projects-Complete-Guide.pdf
+.venv/
+__pycache__/
+.pytest_cache/
