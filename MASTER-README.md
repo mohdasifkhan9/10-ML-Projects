@@ -1,5 +1,8 @@
 # 10 Complete, Independent Machine Learning Projects
 
+> **Official GitHub Repository:** [https://github.com/mohdasifkhan9/10-ML-Projects](https://github.com/mohdasifkhan9/10-ML-Projects.git)  
+> **Clone All Projects:** `git clone https://github.com/mohdasifkhan9/10-ML-Projects.git`
+
 A beginner-friendly, production-structured collection of **10 independent Machine Learning applications** spanning Regression, Classification, NLP, Recommendation Systems, Computer Vision, Anomaly Detection, Time Series Forecasting, and Real-Time Object Detection.
 
 > **Architecture Note:** Every project folder is **100% self-contained** with its own `requirements.txt`, `config.py`, `validate_data.py`, `train.py`, `predict.py`, `app.py`, `src/`, `data/`, `models/`, `notebooks/`, `tests/`, `.gitignore`, and `README.md`.
