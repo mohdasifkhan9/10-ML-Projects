@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Data (ignore downloaded raw datasets, keep sample/)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Trained models and generated plots
+models/*.joblib
+models/*.pkl
+models/*.json
+models/plots/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Testing & IDE
+.pytest_cache/
+.coverage
+.vscode/
+.idea/
+*.log

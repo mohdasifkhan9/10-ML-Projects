@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Data & Weights
+data/raw/*
+!data/raw/.gitkeep
+models/*.pt
+models/*.onnx
+runs/
+
+# Notebooks & Testing
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+.vscode/
+.idea/
+*.log
